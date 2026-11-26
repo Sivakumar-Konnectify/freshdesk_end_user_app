@@ -1,0 +1,14 @@
+{
+  "verifyUser": {
+    "schema": {
+      "method": "GET",
+      "protocol": "https",
+      "host": "<%= iparam.api_host %>",
+      "path": "/api/v2/companies",
+      "headers": {
+        "Authorization": "Bearer <%= iparam.api_key %>",
+        "Content-Type": "application/json"
+      }
+    }
+  }
+}

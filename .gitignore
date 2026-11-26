@@ -1,0 +1,6 @@
+.fdk/
+coverage/
+.report.json
+.freddy-copilot-error.log
+tests/
+log/

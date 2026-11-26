@@ -1,0 +1,14 @@
+{
+  "api_host": {
+    "display_name": "Enter your URL",
+    "description": "e.g. api.yourcompany.com",
+    "type": "text",
+    "required": true
+  },
+  "api_key": {
+    "display_name": "Verify API key",
+    "type": "text",
+    "required": true,
+    "secure": true
+  }
+}
